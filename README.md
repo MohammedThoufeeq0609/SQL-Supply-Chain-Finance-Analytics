@@ -17,7 +17,7 @@ The SQL database system was developed to achieve the following core objectives:
 
 ## Technical Implementation
 
-* **Database:** SQL Server / MySQL / PostgreSQL (Specify your exact RDBMS if you have one, otherwise leave it as SQL).
+* **Database:** SQL Server.
 * **Language:** Advanced SQL (DDL, DML, and DQL for reporting).
 * **Concepts Used:**
     * **Data Modeling:** Creation of **Fact** (`fact_sales_monthly`, `fact_forecast_monthly`) and **Dimension** (`dim_customer`, `dim_product`, `dim_date`) tables.
